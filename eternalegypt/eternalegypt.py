@@ -32,6 +32,7 @@ class Information:
     """Various information from the modem."""
     serial_number = attr.ib(default=None)
     usage = attr.ib(default=None)
+    usage_roaming = attr.ib(default=None)
     upstream = attr.ib(default=None)
     wire_connected = attr.ib(default=None)
     mobile_connected = attr.ib(default=None)
@@ -282,6 +283,7 @@ class LB2120:
 
         result.serial_number = data['general']['FSN']
         result.usage = data['wwan']['dataUsage']['generic']['dataTransferred']
+        result.usage_roaming = data['wwan']['dataUsage']['generic']['dataTransferredRoaming']
         if 'failover' in data:
             result.upstream = data['failover'].get('backhaul')
             result.wire_connected = data['failover'].get('wanConnected')
