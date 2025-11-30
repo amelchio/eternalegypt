@@ -40,6 +40,7 @@ class Information:
     current_nw_service_type = attr.ib(default=None)
     current_ps_service_type = attr.ib(default=None)
     register_network_display = attr.ib(default=None)
+    wan_ip = attr.ib(default=None)
     roaming = attr.ib(default=None)
     radio_quality = attr.ib(default=None)
     rx_level = attr.ib(default=None)
@@ -291,6 +292,7 @@ class LB2120:
         result.current_nw_service_type = data['wwan']['currentNWserviceType']
         result.current_ps_service_type = data['wwan']['currentPSserviceType']
         result.register_network_display = data['wwan']['registerNetworkDisplay']
+        result.wan_ip = data['wwan']['IP']
         result.roaming = data['wwan']['roaming']
         result.radio_quality = data['wwanadv']['radioQuality']
         result.rx_level = data['wwanadv']['rxLevel']
