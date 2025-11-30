@@ -29,6 +29,7 @@ async def get_information():
             print("current_nw_service_type: {}".format(result.current_nw_service_type))
             print("current_ps_service_type: {}".format(result.current_ps_service_type))
             print("register_network_display: {}".format(result.register_network_display))
+            print("wan_ip: {}".format(result.wan_ip))
             print("roaming: {}".format(result.roaming))
             print("radio_quality: {}".format(result.radio_quality))
             print("rx_level: {}".format(result.rx_level))
